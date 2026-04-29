@@ -42,61 +42,61 @@ E. `student.courseLoad[0]`
 
 ## Question 13
 ### A.
-Output: `'32'`
+Output: `'32'`  
 Explanation: In this case, the `+` operator is treated as concatenation since one of the operands is a string. So it concatenates `'3'` with the string representation of `2`, becoming `'32'`.
 
 ### B.
-Output: `1`
+Output: `1`  
 Explanation: The `-` operator is only for numeric subtraction, so `'3'` becomes the integer `3`, and `3-2` evaluates to `1`.
 
 ### C.
-Output: `3`
+Output: `3`  
 Explanation: In this case, we are doing numeric addiction with the `+` operator, so `null` gets converted to `0`. Hence we get `3`.
 
 ### D.
-Output: `'3null'`
+Output: `'3null'`  
 Explanation: Since one operand is a string, the `+` is for string concatenation, so we concatenate to get `'3null'` after `null` is converted to a string.
 
 ### E.
-Output: `4`
+Output: `4`  
 Here we are doing numeric addition, so `true` is converted to `1`. Therefore since 3+1=4, we get an output of `4`.
 
 ### F.
-Output: `0`
+Output: `0`  
 Explanation: Here we are doing numeric addition since there are no strings. `false` and `null` both equate to `0` numerically, so we get 0+0 = 0.
 
 ### G.
-Output: `'3undefined'`
+Output: `'3undefined'`  
 Explanation: Since one operand is a string, we convert all operands into strings and do concatenation. This gives us `'3undefined'`.
 
 ### H.
-Output: `NaN`
+Output: `NaN`  
 Explanation: Here we are trying to do numeric subtraction. However, undefined is not representable as a number, so we get `NaN`.
 
 ## Question 14
 
 ### A.
-Output: true
+Output: true  
 Explanation: The `>` is for comparison, so the string is converted into a number for them to both be numbers. Thus this becomes `2 > 1`, which is `true`.
 
 ### B.
-Output: `false`
+Output: `false`  
 Explanation. Since both operands we are comparing are strings, we JS compares them lexicographically. It begins with the first characters of each string: `1` and `2`. Since 1 is less than 2, it outputs `false`.
 
 ### C.
-Output: `true`
+Output: `true`  
 Explanation: The `==` is for checking if two things have the same value, even if they don't have the same type. So the string `'2'` gets converted into an integer before the comparison, resulting in `true`.
 
 ### D.
-Output: `false`
+Output: `false`  
 Explanation: The `===` operator is for checking both value and type. Since both operands have the same value but not the same type, it returns false.
 
 ### E.
-Output: `false`
+Output: `false`  
 Explanation: JS converts `true` to `1` in order to do the comparison. Since 1 does not equal 2, it returns `false`.
 
 ### F.
-Output: `true`
+Output: `true`  
 Explanation: `Boolean(2)` converts the integer `2` to a boolean value. Since JS considers any non-zero number to be "truthy", this becomes `true`. Meaning the overall expression is `true`.
 
 ## Question 15.
@@ -113,10 +113,10 @@ The result is `[2,4,6]`. We call `modifyArray` on the input of `[1,2,3]` and cal
 
 # Question 19
 The code will print this:
-`
+```
 1
 4
 3
 2
-`
+```
 In that order. This is because JS starts with the synchronous code first. It prints `1` and then `4`. Then it gets to the setTimeout callback with a wait time of 0, and prints `3`. Finally it prints `2`, since it had the largest wait time (1 second).

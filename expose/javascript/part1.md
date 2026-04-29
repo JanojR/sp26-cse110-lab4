@@ -1,11 +1,11 @@
 # Part 1
 
 ## Question 1
-Line 9 prints this: 
+Line 9 prints this:  
 values added: 20
 
 ## Question 2
-Line 13 prints this:
+Line 13 prints this:  
 final result: 20
 
 ## Question 3
@@ -14,7 +14,7 @@ We shouldn't use `var` because it is function-scoped instead of block-scoped lik
 ---
 
 ## Question 4
-Line 9 prints this:
+Line 9 prints this:  
 values added: 20
 
 ## Question 5
